@@ -1,0 +1,1 @@
+Put the six Instacart CSV files here (see README.md, section 1).
